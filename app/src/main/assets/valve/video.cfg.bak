@@ -1,0 +1,8 @@
+//		video.cfg - archive of renderer variables
+setr fullscreen "0"
+setr height "1080"
+setr vid_displayfrequency "0"
+setr vid_highdpi "1"
+setr vid_mode "-1"
+setr width "1080"
+// end of video.cfg
